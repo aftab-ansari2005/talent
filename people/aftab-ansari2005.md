@@ -3,8 +3,8 @@ github: aftab-ansari2005
 name: Aftab
 headline: Full-stack developer building data tools and search features with Python and React
 availability: open-to-offers
-open_to: collaboration
-work_mode: remote
+open_to: full-time, collaboration
+work_mode: remote, hybrid, on-site
 areas: Python, React, Node.js, PostgreSQL, data processing, search, regression testing
 links: https://www.linkedin.com/in/aftab-/
 ---
